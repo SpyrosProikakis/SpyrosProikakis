@@ -46,14 +46,16 @@ A Machine Learning and Deep Learning project focused on text classification over
 - 🔗 [View Repository](https://github.com/SpyrosProikakis/IMDB-machine-learning)
 
 #### 🌟 Other Projects
-- **[Document Indexing & Semantic Search with Elasticsearch](https://github.com/SpyrosProikakis/Document_Indexing_Elasticsearch)**  
-  Information Retrieval and NLP project focused on indexing documents and computing text similarity using embeddings and Elasticsearch.
-  
+
 - **[Distributed Systems App (MapReduce & Android)](https://github.com/SpyrosProikakis/Distributed-Systems-project-)**  
   A Full-Stack Distributed Systems project built in **Java** and **Android Studio**. Implements a custom MapReduce architecture using multithreading and TCP socket communication across a Front-End Android Client, Master Server, Worker Nodes, and a Reducer.
 
 - **[2D Game Development](https://github.com/SpyrosProikakis/2D-GAME)**  
   An interactive 2D game featuring custom gameplay mechanics, collision handling, and game loop logic.
+
+- **[Document Indexing & Semantic Search with Elasticsearch](https://github.com/SpyrosProikakis/Document_Indexing_Elasticsearch)**  
+  Information Retrieval and NLP project focused on indexing documents and computing text similarity using embeddings and Elasticsearch.
+  
 
 ---
 
