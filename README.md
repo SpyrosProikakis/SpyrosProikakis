@@ -1,6 +1,6 @@
 # Hi there, I'm Spyros Proikakis 👋
 
-I'm a 22-year-old Recent Computer Science Graduate from **Athens University of Business and Economics (AUEB)**, specialized in the **Data Science & Machine Learning** study field.
+I'm a 22-year-old recent Computer Science Graduate from **Athens University of Business and Economics (AUEB)**, specialized in the **Data Science & Machine Learning** study field.
 
 - 🔭 I’m interested in **Data Science 📊 | Artificial Intelligence 🤖 | Machine Learning 🧠 | Software Development 💻**
 - 👯 I’m currently learning about **AI Engineering & LLMs**
