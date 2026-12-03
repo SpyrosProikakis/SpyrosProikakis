@@ -52,6 +52,11 @@ A Machine Learning and Deep Learning project focused on text classification over
 - **[Distributed Systems App (MapReduce & Android)](https://github.com/SpyrosProikakis/Distributed-Systems-project-)**  
   A Full-Stack Distributed Systems project built in **Java** and **Android Studio**. Implements a custom MapReduce architecture using multithreading and TCP socket communication across a Front-End Android Client, Master Server, Worker Nodes, and a Reducer.
 
+- **[2D Game Development](https://github.com/SpyrosProikakis/2D-GAME)**  
+  An interactive 2D game featuring custom gameplay mechanics, collision handling, and game loop logic.
+
+---
+
 ---
 
 ### 🤝 Connect with Me
